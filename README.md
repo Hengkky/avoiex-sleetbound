@@ -4,11 +4,47 @@
 
 # Avoiex // Sleetbound
 
-A cohesive icy-teal rice for Hyprland: DMS, Kitty, OpenCode, btop,
-Fastfetch, Starship, GRUB, and companion tooling for SDDM video loops.
+<div align="center">
+  <strong>One visual language. From the first frame of boot to the last line in your terminal.</strong>
+  <br><br>
+  <a href="https://github.com/Hengkky/avoiex-sleetbound/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/Hengkky/avoiex-sleetbound/validate.yml?branch=main&amp;style=flat-square&amp;label=build&amp;color=70c8cf" alt="Build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-a8cae6?style=flat-square" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/platform-Arch%20Linux-9cd7d2?style=flat-square" alt="Arch Linux">
+</div>
+
+## What is this?
+
+**Avoiex Sleetbound** is a complete icy-teal visual theme for a Hyprland desktop.
+Instead of collecting unrelated color schemes, it carries one consistent look
+through the boot menu, desktop shell, terminal, system monitor, prompt, system
+info, and coding interface.
+
+It is a **theme pack and dotfiles collection**, not a Linux distribution and not
+a replacement for your current setup. Install only the pieces you want, keep
+your existing keybinds and workflow, and restore the previous files from an
+automatic backup whenever needed.
 
 The visual system is built around deep blue-black surfaces, icy steel-blue
-borders, restrained teal accents, transparent terminals, and quiet motion.
+borders, restrained teal signals, transparent glass, and quiet motion. The goal
+is cinematic atmosphere without sacrificing readability.
+
+## The full visual path
+
+| Layer | What Sleetbound changes |
+| --- | --- |
+| **Boot** | GRUB layout, generated landscape treatment, font, and selection style |
+| **Login helper** | Tool for building smoother continuous SDDM video loops |
+| **Desktop** | DMS palette, glass surfaces, launcher, bar, popups, and Hyprland borders |
+| **Terminal** | Kitty glass colors, Starship prompt, btop, and Fastfetch identity |
+| **Code** | Transparent OpenCode theme with matching syntax, diff, and feedback colors |
+
+## Why use it?
+
+- **Cohesive:** every component uses the same intentional palette.
+- **Selective:** install one component or the complete user-level stack.
+- **Safe:** replaced files are backed up and restore scripts are included.
+- **Portable:** personal paths, credentials, device settings, and private media are excluded.
+- **Media-conscious:** bring your own licensed wallpaper instead of receiving mystery assets.
 
 ## Palette
 
@@ -25,7 +61,7 @@ borders, restrained teal accents, transparent terminals, and quiet motion.
 
 Machine-readable versions live in [`palette/`](palette/).
 
-## Included
+## Repository contents
 
 - DMS dark/light custom theme and an optional glass-settings overlay.
 - Kitty glass palette with `0.25` background opacity.
@@ -34,6 +70,9 @@ Machine-readable versions live in [`palette/`](palette/).
 - GRUB theme layout plus generators for the background, font, and selection assets.
 - A stream builder that avoids Qt5 end-of-media stutter in SDDM.
 - Backup-aware user config installer and restore scripts.
+
+If you are new to ricing, start with the user-level installer below. GRUB and
+SDDM tooling are separate because they need extra care and, for GRUB, root access.
 
 ## Quick start
 
