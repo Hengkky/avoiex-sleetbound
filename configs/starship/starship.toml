@@ -1,0 +1,33 @@
+# Avoiex Sleet prompt for Bash and Zsh in Kitty.
+format = "$directory$git_branch$git_status$cmd_duration$status\n$character"
+add_newline = true
+
+[directory]
+style = "bold #70c8cf"
+format = "[  $path]($style) "
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+symbol = " "
+style = "bold #a8cae6"
+format = "[on $symbol$branch]($style) "
+
+[git_status]
+style = "#ff8a9a"
+format = "[($all_status$ahead_behind)]($style) "
+
+[cmd_duration]
+min_time = 2000
+style = "#e7c786"
+format = "[took $duration]($style) "
+
+[status]
+disabled = false
+style = "bold #ed7182"
+format = "[exit $status]($style) "
+
+[character]
+success_symbol = "[❯](bold #9cd7d2)"
+error_symbol = "[❯](bold #ff8a9a)"
+vimcmd_symbol = "[❮](bold #70c8cf)"

@@ -1,0 +1,115 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-direct",
+    "source": "~/.config/fastfetch/avoiex-sleet.png",
+    "width": 18,
+    "height": 12,
+    "padding": {
+      "top": 1,
+      "right": 3
+    },
+    "cache": true
+  },
+  "display": {
+    "separator": "  ",
+    "key": {
+      "width": 15
+    },
+    "color": {
+      "keys": "#9cd7d2",
+      "title": "#a8cae6",
+      "output": "#eaf4f6",
+      "separator": "#52656d"
+    },
+    "percent": {
+      "type": ["num"]
+    },
+    "bar": {
+      "char": {
+        "elapsed": "━",
+        "total": "━"
+      },
+      "color": {
+        "elapsed": "#70c8cf",
+        "total": "#203038"
+      },
+      "width": 12
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "{##a8cae6}AVOIEX{#}  {##70c8cf}SLEET // ARCH{#}"
+    },
+    {
+      "type": "custom",
+      "format": "{##23434b}━━━━━━━━━━━━━━━━━━━━━━━━━━{#}"
+    },
+    {
+      "type": "title",
+      "key": "  user",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇  system"
+    },
+    {
+      "type": "kernel",
+      "key": "  kernel"
+    },
+    {
+      "type": "uptime",
+      "key": "󰅐  uptime"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖  packages"
+    },
+    {
+      "type": "wm",
+      "key": "󰖲  compositor"
+    },
+    {
+      "type": "terminal",
+      "key": "  terminal"
+    },
+    {
+      "type": "cpu",
+      "key": "  cpu",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": "󰢮  gpu",
+      "format": "{name}",
+      "keyWidth": 13
+    },
+    {
+      "type": "memory",
+      "key": "  memory",
+      "format": "{used} / {total}  {percentage}"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊  disk",
+      "folders": "/",
+      "format": "{size-used} / {size-total}  {size-percentage}"
+    },
+    {
+      "type": "battery",
+      "key": "󰁹  battery",
+      "format": "{capacity} [{status}]"
+    },
+    {
+      "type": "custom",
+      "format": "{##23434b}━━━━━━━━━━━━━━━━━━━━━━━━━━{#}"
+    },
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}

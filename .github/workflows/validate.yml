@@ -1,0 +1,20 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install audit dependency
+        run: sudo apt-get update && sudo apt-get install -y ripgrep
+      - name: Run repository audit
+        run: ./scripts/audit.sh
+      - name: Compile Python helpers
+        run: python3 -m compileall -q scripts themes/grub

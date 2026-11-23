@@ -1,0 +1,21 @@
+{
+  "currentThemeName": "custom",
+  "customThemeFile": "__HOME__/.config/dms/themes/avoiex-sleet.json",
+  "matugenScheme": "scheme-fidelity",
+  "matugenSeedColor": "#70C8CF",
+  "matugenSpec": "dms",
+  "terminalsAlwaysDark": true,
+  "blurEnabled": true,
+  "blurBorderEnabled": true,
+  "blurBorderColor": "outline",
+  "blurBorderOpacity": 0.4,
+  "containerSaturation": 82,
+  "popupTransparency": 0.88,
+  "blurStrength": 48,
+  "foregroundLayerTransparency": 0.94,
+  "blurLayerOutlineOpacity": 0.14,
+  "fontFamily": "JetBrainsMono Nerd Font Mono",
+  "fontScale": 0.9,
+  "buttonColorMode": "primary",
+  "controlCenterTileColorMode": "primary"
+}

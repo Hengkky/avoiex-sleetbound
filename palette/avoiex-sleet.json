@@ -1,0 +1,18 @@
+{
+  "name": "Avoiex Sleetbound",
+  "background": "#071015",
+  "backgroundDeep": "#070C10",
+  "surface": "#10191E",
+  "surfaceRaised": "#172329",
+  "surfaceHighest": "#203038",
+  "primary": "#9CD7D2",
+  "secondary": "#A8CAE6",
+  "accent": "#70C8CF",
+  "foreground": "#EAF4F6",
+  "foregroundBright": "#F4FAFB",
+  "muted": "#71868E",
+  "mutedDark": "#52656D",
+  "error": "#FF8A9A",
+  "warning": "#E7C786",
+  "success": "#B4D7AA"
+}

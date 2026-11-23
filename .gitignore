@@ -1,0 +1,21 @@
+# Private media and generated boot assets
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+themes/grub/background.png
+themes/grub/font.pf2
+
+# Local state and backups
+.env
+.env.*
+private/
+backups/
+*.bak
+*.log
+__pycache__/
+
+# Keep the repository-authored Fastfetch mark
+!assets/fastfetch/avoiex-mark.png

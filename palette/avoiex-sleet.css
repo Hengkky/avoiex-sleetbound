@@ -1,0 +1,17 @@
+:root {
+  --avoiex-background: #071015;
+  --avoiex-background-deep: #070c10;
+  --avoiex-surface: #10191e;
+  --avoiex-surface-raised: #172329;
+  --avoiex-surface-highest: #203038;
+  --avoiex-primary: #9cd7d2;
+  --avoiex-secondary: #a8cae6;
+  --avoiex-accent: #70c8cf;
+  --avoiex-foreground: #eaf4f6;
+  --avoiex-foreground-bright: #f4fafb;
+  --avoiex-muted: #71868e;
+  --avoiex-muted-dark: #52656d;
+  --avoiex-error: #ff8a9a;
+  --avoiex-warning: #e7c786;
+  --avoiex-success: #b4d7aa;
+}
