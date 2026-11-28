@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">SDDM helper preview</title><desc id="desc">Login preview and media-loop helper concept, without redistributing third-party artwork.</desc>
+<rect width="1200" height="700" fill="#071015"/>
+<rect x="24" y="24" width="1152" height="652" rx="16" fill="#05090c" stroke="#a8cae6" stroke-opacity="0.65" stroke-width="2"/>
+<circle cx="52" cy="51" r="6" fill="#ed7182"/><circle cx="73" cy="51" r="6" fill="#e7c786"/><circle cx="94" cy="51" r="6" fill="#9bc49a"/>
+<text x="126" y="58" fill="#70c8cf" font-size="16" font-weight="700">SDDM HELPER</text>
+<text x="960" y="58" fill="#71868e" font-size="12" font-weight="400">AVOIEX / SLEETBOUND</text>
+<line x1="42" y1="82" x2="1158" y2="82" stroke="#203038" stroke-width="1"/>
+<rect x="66" y="112" width="1068" height="512" rx="0" fill="#0a1117" stroke="#203038"/><text x="494" y="202" fill="#eaf4f6" font-size="30" font-weight="400">ようこそ</text><text x="484" y="246" fill="#eaf4f6" font-size="34" font-weight="700">01:03 PM</text><text x="470" y="278" fill="#71868e" font-size="14" font-weight="400">Avoiex / Sleetbound</text><rect x="402" y="326" width="396" height="44" rx="22" fill="none" stroke="#a8cae6"/><text x="450" y="354" fill="#eaf4f6" font-size="15" font-weight="400">username</text><rect x="402" y="390" width="396" height="44" rx="22" fill="none" stroke="#a8cae6"/><text x="450" y="418" fill="#eaf4f6" font-size="15" font-weight="400">password</text><rect x="402" y="458" width="396" height="46" rx="23" fill="#70c8cf" stroke="none"/><text x="558" y="488" fill="#05090c" font-size="17" font-weight="700">Login</text><text x="478" y="548" fill="#eaf4f6" font-size="14" font-weight="400">Session: Hyprland</text><rect x="96" y="578" width="410" height="10" rx="5" fill="#203038" stroke="none"/><rect x="96" y="578" width="210" height="10" rx="5" fill="#9cd7d2" stroke="none"/><text x="96" y="610" fill="#9cd7d2" font-size="13" font-weight="400">extended loop</text><text x="930" y="610" fill="#a8cae6" font-size="13" font-weight="400">12x stream</text>
+</svg>

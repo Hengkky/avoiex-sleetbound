@@ -50,6 +50,38 @@ The abstract header above is the project identity. The screenshot makes the
 stack easier to understand at a glance: one palette carried from boot, through
 login and the desktop shell, into terminal, monitoring, and code.
 
+## Component gallery
+
+These media-free previews show what each integration is responsible for. They
+are rendered from the repository palette and configuration semantics, so they
+stay safe to publish and do not pretend to be exact screenshots of every
+application version. The Kitty showcase above is the real themed terminal;
+these cards explain the rest of the system at a glance.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/tools/dms.svg" alt="DMS preview" width="100%"><br><strong>DMS</strong><br><sub>Bar, launcher, controls, and glass surfaces</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/kitty.svg" alt="Kitty preview" width="100%"><br><strong>Kitty</strong><br><sub>Terminal, cursor, tabs, and ANSI palette</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/opencode.svg" alt="OpenCode preview" width="100%"><br><strong>OpenCode</strong><br><sub>Syntax, diff, and coding surfaces</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/tools/btop.svg" alt="btop preview" width="100%"><br><strong>btop</strong><br><sub>Graphs, process states, and readable feedback</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/starship.svg" alt="Starship preview" width="100%"><br><strong>Starship</strong><br><sub>Prompt, branch, and installer status</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/fastfetch.svg" alt="Fastfetch preview" width="100%"><br><strong>Fastfetch</strong><br><sub>System identity and palette mark</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/tools/hyprland.svg" alt="Hyprland preview" width="100%"><br><strong>Hyprland</strong><br><sub>Focus borders, gaps, and workspaces</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/grub.svg" alt="GRUB preview" width="100%"><br><strong>GRUB</strong><br><sub>Boot menu layout and selection state</sub></td>
+    <td align="center"><img src="docs/screenshots/tools/sddm-helper.svg" alt="SDDM helper preview" width="100%"><br><strong>SDDM helper</strong><br><sub>Login composition and loop-builder concept</sub></td>
+  </tr>
+</table>
+
+Regenerate the safe gallery after changing the palette or component map:
+
+```bash
+python3 scripts/render-previews.py
+```
+
 ## Tools at a glance
 
 | Layer | Tool | Role in Sleetbound | Repository entry point |
