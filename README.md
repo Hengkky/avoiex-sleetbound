@@ -38,6 +38,37 @@ is cinematic atmosphere without sacrificing readability.
 | **Terminal** | Kitty glass colors, Starship prompt, btop, and Fastfetch identity |
 | **Code** | Transparent OpenCode theme with matching syntax, diff, and feedback colors |
 
+## Preview
+
+This is a clean Kitty showcase of the public Avoiex palette and component map.
+It uses the actual repository theme, but intentionally contains no personal
+wallpaper, chat history, or machine-specific data:
+
+![Avoiex Sleetbound toolchain showcase](docs/screenshots/avoiex-toolchain.png)
+
+The abstract header above is the project identity. The screenshot makes the
+stack easier to understand at a glance: one palette carried from boot, through
+login and the desktop shell, into terminal, monitoring, and code.
+
+## Tools at a glance
+
+| Layer | Tool | Role in Sleetbound | Repository entry point |
+| --- | --- | --- | --- |
+| Boot | **GRUB** | Menu layout, landscape treatment, font, and selection states | [`themes/grub/`](themes/grub/) |
+| Login | **SDDM + FFmpeg** | Helper for building a longer, smoother login video loop | [`tools/extend-sddm-loop.sh`](tools/extend-sddm-loop.sh) |
+| Desktop shell | **DMS** | Bar, launcher, popups, widgets, and shared color surfaces | [`configs/dms/`](configs/dms/) |
+| Compositor | **Hyprland** | Icy borders and compositor-side window styling | [`configs/hypr/`](configs/hypr/) |
+| Terminal | **Kitty** | Glass terminal, cursor, borders, tabs, and ANSI palette | [`configs/kitty/avoiex-sleet.conf`](configs/kitty/avoiex-sleet.conf) |
+| Prompt | **Starship** | Matching shell prompt and status accents | [`configs/starship/starship.toml`](configs/starship/starship.toml) |
+| Monitor | **btop** | System monitor colors and readable state feedback | [`configs/btop/themes/avoiex-sleet.theme`](configs/btop/themes/avoiex-sleet.theme) |
+| System identity | **Fastfetch** | Logo/portrait treatment and system information colors | [`configs/fastfetch/`](configs/fastfetch/) |
+| Code | **OpenCode** | Editor chrome, syntax, diff, and feedback colors | [`configs/opencode/themes/avoiex-sleet.json`](configs/opencode/themes/avoiex-sleet.json) |
+| Automation | **Bash + Python** | Backup-aware installers, restore flow, audits, and asset generation | [`scripts/`](scripts/) |
+
+The project is a theme pack for an existing Arch Linux + Hyprland setup. It is
+not a distribution, window manager, login manager, or replacement for any of
+the tools above.
+
 ## Why use it?
 
 - **Cohesive:** every component uses the same intentional palette.
